@@ -14,6 +14,9 @@ def main():
     print(f"Screen height: {SCREEN_HEIGHT}")
 
     screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))
+    updatable = pygame.sprite.Group()
+    drawable = pygame.sprite.Group()
+    player.Player.containers = (updatable, drawable)
     player1 = player.Player( SCREEN_WIDTH /2, SCREEN_HEIGHT/2)
     while True:
         log_state()
@@ -22,8 +25,10 @@ def main():
                 return
 
         screen.fill("black")
-        player1.update(dt)
-        player1.draw(screen)
+        updatable.update(dt)
+        for obj in drawable:
+            obj.draw(screen)
+
 
         pygame.display.flip()
         dt = clock.tick(60) /1000
