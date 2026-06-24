@@ -1,8 +1,10 @@
 import constants
 import circleshape
+import pygame
 class Shot(circleshape.CircleShape):
     def __init__(self, x, y):
-    super().__init__(x, y, constants.SHOT_RADIUS)
+
+        super().__init__(x, y, constants.SHOT_RADIUS)
 
 
 
