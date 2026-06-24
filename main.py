@@ -3,6 +3,7 @@ import pygame
 import player
 import asteroid
 import asteroidfield
+import shot
 from logger import log_state, log_event 
 from constants import SCREEN_WIDTH, SCREEN_HEIGHT
 
@@ -25,6 +26,7 @@ def main():
     asteroid.Asteroid.containers = (asteroids, updatable, drawable)
     asteroidfield.AsteroidField.containers= updatable
     ast_obj = asteroidfield.AsteroidField()
+    shot.Shot.containers = (shots, drawable, updatable)
     while True:
         log_state()
         for event in pygame.event.get():
