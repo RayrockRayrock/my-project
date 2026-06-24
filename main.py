@@ -18,6 +18,7 @@ def main():
     screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))
     updatable = pygame.sprite.Group()
     drawable = pygame.sprite.Group()
+    shots = pygame.sprite.Group()
     player.Player.containers = (updatable, drawable)
     player1 = player.Player( SCREEN_WIDTH /2, SCREEN_HEIGHT/2)
     asteroids = pygame.sprite.Group()
