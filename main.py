@@ -3,7 +3,7 @@ import pygame
 import player
 import asteroid
 import asteroidfield
-from logger import log_state
+from logger import log_state, log_event 
 from constants import SCREEN_WIDTH, SCREEN_HEIGHT
 
 def main():
