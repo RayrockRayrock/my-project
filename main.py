@@ -1,4 +1,4 @@
-
+import sys
 import pygame
 import player
 import asteroid
@@ -32,6 +32,11 @@ def main():
 
         screen.fill("black")
         updatable.update(dt)
+        for ast in asteroid:
+            if ast.collides_with(player1):
+                log_event("player_hit")
+                print("Game over!")
+                sys.exit()
         for obj in drawable:
             obj.draw(screen)
 
