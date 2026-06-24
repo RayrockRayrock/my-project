@@ -32,7 +32,7 @@ def main():
 
         screen.fill("black")
         updatable.update(dt)
-        for ast in asteroid:
+        for ast in asteroids:
             if ast.collides_with(player1):
                 log_event("player_hit")
                 print("Game over!")
